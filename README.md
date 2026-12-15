@@ -34,10 +34,6 @@ I like finding where the time or the errors *actually* go, then designing the sm
 
 ## 🤖 Applied AI
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ### 🧾 BioBytes — AI Biodata Extraction
 **Hackfest 2026 · Python · Vision LLM**
 
@@ -48,25 +44,18 @@ Users upload biodatas as PDFs and photos — often **handwritten or multilingual
 - 🔎 **Deterministic alias + fuzzy matching** maps values to what the form accepts
 - ⚖️ **Constrained LLM judge** only breaks ties — cheaper and easier to trust
 
-**Result → 97.9% field retention** on real-world biodatas, with output constrained to valid form values.
-
-</td>
-<td width="45%" valign="top">
-
 ```mermaid
-flowchart TD
-  A[📄 Upload<br/>PDF · JPG · PNG] --> B{🚦 Is it a biodata?}
-  B -- no --> X[Reject early]
-  B -- yes --> C[👁️ Vision LLM<br/>extract fields]
-  C --> D[🔎 Fuzzy + alias<br/>normalise]
-  D -- matched --> F[✅ Structured JSON]
-  D -- ambiguous --> E[⚖️ LLM judge<br/>tie-break]
+flowchart LR
+  A["Upload: PDF / JPG / PNG"] --> B{"Is it a biodata?"}
+  B -- no --> X["Reject early"]
+  B -- yes --> C["Vision LLM: extract fields"]
+  C --> D["Fuzzy + alias match"]
+  D -- matched --> F["Structured JSON"]
+  D -- ambiguous --> E["Constrained LLM judge"]
   E --> F
 ```
 
-</td>
-</tr>
-</table>
+**Result → 97.9% field retention** on real-world biodatas, with output constrained to valid form values.
 
 **What I work with in AI:**
 
@@ -98,10 +87,10 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  A[(MySQL<br/>320+ tables)] -->|binlog| B[Maxwell CDC]
-  B --> C[[Kafka<br/>change events]]
-  C --> D[(OpenSearch<br/>400K+ docs)]
-  D --> E[REST API + Redis]
+  A[("MySQL: 320+ tables")] -->|binlog| B["Maxwell CDC"]
+  B --> C["Kafka change events"]
+  C --> D[("OpenSearch: 400K+ docs")]
+  D --> E["REST API + Redis"]
 ```
 
 Every row change is indexed in near real time — reads never touch the bucketed tables.
