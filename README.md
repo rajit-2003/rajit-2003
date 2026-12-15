@@ -222,8 +222,6 @@ flowchart LR
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=rajit-2003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" />
 <img height="170" src="https://streak-stats.demolab.com?user=rajit-2003&theme=tokyonight&hide_border=true" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rajit-2003&theme=tokyo-night&hide_border=true&area=true" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajit-2003/rajit-2003/output/github-snake-dark.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/rajit-2003/rajit-2003/output/github-snake.svg" />
