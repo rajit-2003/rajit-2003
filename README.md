@@ -1,100 +1,165 @@
-
 <div align="center">
 
-# Rajit Purviya
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:2563eb&height=190&section=header&text=Rajit%20Purviya&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Backend%20%E2%80%A2%20Distributed%20Systems%20%E2%80%A2%20Applied%20AI&descAlignY=58&descSize=18" width="100%" />
 
-### Software Engineer | Backend • Distributed Systems • Applied AI
+<a href="https://rajit-2003.github.io"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=680&lines=Software+Engineer+%40+Shaadi.com;Building+LLM+%26+Vision-AI+pipelines;Go+%E2%80%A2+Kafka+%E2%80%A2+OpenSearch+%E2%80%A2+AWS;IIT+(BHU)+%E2%80%A2+Codeforces+Expert+%E2%80%A2+LeetCode+Knight" alt="Typing intro" /></a>
 
-Building scalable systems, optimizing production infrastructure and exploring AI-powered products.
+<br/>
 
-[LinkedIn](https://www.linkedin.com/in/rajit-singh-purviya/) • [GitHub](https://github.com/rajit-2003) • [Email](mailto:rajitpurviya9@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rajit--2003.github.io-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rajit-2003.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajit-singh-purviya/)
+[![Resume](https://img.shields.io/badge/Résumé-Download-2563eb?style=for-the-badge&logo=readdotcv&logoColor=white)](https://rajit-2003.github.io/resume.pdf)
+[![Email](https://img.shields.io/badge/Email-Say_hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajitpurviya9@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=rajit-2003&color=0e7490&style=flat-square&label=Profile+views" alt="Profile views" />
 
 </div>
 
 ---
 
-## About Me
+## 👋 About Me
 
-Software Engineer at **Shaadi.com (People Interactive)** and IIT (BHU) graduate.
+```yaml
+name:      Rajit Purviya
+role:      Software Engineer @ Shaadi.com (People Interactive)
+education: B.Tech, Electrical Engineering — IIT (BHU) Varanasi (2022–2026)
+focus:     [Backend Systems, Distributed Systems, Applied AI / LLM Pipelines]
+building:  Go microservices, Kafka CDC pipelines, Vision-LLM document extraction
+open_to:   Backend, distributed-systems and AI-infrastructure conversations
+```
 
-I enjoy engineering scalable backend systems, designing distributed architectures, solving complex technical problems and building intelligent applications using AI.
-
-- ⚙️ Building production-grade backend services and microservices.
-- 🏗️ Interested in System Design, distributed systems, scalability and reliability.
-- 🤖 Exploring LLMs, Vision AI, intelligent automation and AI-driven applications.
-- 📈 Focused on performance optimization, infrastructure efficiency and engineering impact.
-- 🧠 Codeforces Expert | LeetCode Knight | CodeChef 4-Star.
-
----
-
-## Engineering Impact
-
-| | |
-|---|---|
-| ⚡ **35%** | Improvement in API response times |
-| 📉 **25%** | Reduction in backend error rates |
-| 💰 **20%** | Infrastructure cost savings through AWS Graviton migration |
-| 🔄 **400K+** | Records indexed through a Kafka-based CDC pipeline |
-| 🤖 **97.9%** | Field retention in AI biodata extraction pipeline |
-| 🛠️ **15+** | REST APIs developed and maintained |
+I like finding where the time or the errors *actually* go, then designing the smallest system that fixes it — whether that's a real-time search index or an LLM pipeline you can trust in production.
 
 ---
 
-## Tech Stack
+## 🤖 Applied AI
 
-<div align="center">
+<table>
+<tr>
+<td width="55%" valign="top">
 
-### Languages
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+### 🧾 BioBytes — AI Biodata Extraction
+**Hackfest 2026 · Python · Vision LLM**
+
+Users upload biodatas as PDFs and photos — often **handwritten or multilingual**. BioBytes turns them into validated registration fields automatically.
+
+- 🚦 **Gate** rejects non-biodata uploads before any expensive processing
+- 👁️ **Vision LLM** extracts raw fields, including from handwriting
+- 🔎 **Deterministic alias + fuzzy matching** maps values to what the form accepts
+- ⚖️ **Constrained LLM judge** only breaks ties — cheaper and easier to trust
+
+**Result → 97.9% field retention** on real-world biodatas, with output constrained to valid form values.
+
+</td>
+<td width="45%" valign="top">
+
+```mermaid
+flowchart TD
+  A[📄 Upload<br/>PDF · JPG · PNG] --> B{🚦 Is it a biodata?}
+  B -- no --> X[Reject early]
+  B -- yes --> C[👁️ Vision LLM<br/>extract fields]
+  C --> D[🔎 Fuzzy + alias<br/>normalise]
+  D -- matched --> F[✅ Structured JSON]
+  D -- ambiguous --> E[⚖️ LLM judge<br/>tie-break]
+  E --> F
+```
+
+</td>
+</tr>
+</table>
+
+**What I work with in AI:**
+
+![OpenAI](https://img.shields.io/badge/GPT--5_Mini-412991?style=flat-square&logo=openai&logoColor=white)
+![Vision LLMs](https://img.shields.io/badge/Vision_LLMs-0e7490?style=flat-square&logo=probot&logoColor=white)
+![Structured Extraction](https://img.shields.io/badge/Structured_Extraction-2563eb?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7c3aed?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-0f766e?style=flat-square)
+![LLM as Judge](https://img.shields.io/badge/LLM--as--Judge-b45309?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### Backend & Distributed Systems
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+> 🧭 **Also exploring:** natural-language querying over graph algorithms in [Metro Route Optimization](https://github.com/rajit-2003/Metro-Rail-Route-Optimization) — ask *"shortest path from A to D avoiding B"* and let an LLM drive Dijkstra.
 
-### Databases & Search
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![ScyllaDB](https://img.shields.io/badge/ScyllaDB-6CD5E5?style=flat-square)
-![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square)
+---
 
-### AI & Cloud
-![OpenAI](https://img.shields.io/badge/LLMs-412991?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+## 🚀 Featured Projects
+
+| Project | What it does | Stack | Links |
+|:--|:--|:--|:--|
+| 🔍 **Algoverse** | DSA search engine indexing **14K+ problems** from Codeforces, LeetCode and CodeChef, plus **9 interactive algorithm visualisations** (KMP, tries, binary search) | React · TypeScript · Python · Vercel · GitHub Actions | [**Live demo ↗**](https://rajit-2003.github.io/algoverse/) · [Source](https://github.com/rajit-2003/Algoverse-DSA-BASED-SEARCH-ENGINE-) |
+| 🧊 **Rubik's Cube Solver** | Solves any scrambled cube with **IDA\*, A\* and IDDFS** guided by pattern-database heuristics | C++ · CMake | [**Live demo ↗**](https://rajit-2003.github.io/rubiks/) · [Source](https://github.com/rajit-2003/Rubrick_Cube_Solver) |
+| 🎨 **Real-Time Whiteboard** | Shared drawing canvas for **50+ concurrent users** with **sub-second** Socket.IO sync | React · Node.js · Socket.IO · MongoDB · JWT | [**Live demo ↗**](https://rajit-2003.github.io/whiteboard/) · [Source](https://github.com/rajit-2003/Real_Time_WhiteBoard) |
+| 🔄 **Contact View Microservice** | Replaced a **320+ table MySQL scan** with one indexed query over **400K+ docs** | Maxwell · Kafka · OpenSearch · Redis · Go | Production @ Shaadi.com |
+| 🧾 **BioBytes** | Vision-LLM document intelligence with **97.9% field retention** | Python · Vision LLM · OCR | Hackfest 2026 |
+
+<details>
+<summary><b>🔄 How the Contact View CDC pipeline works</b></summary>
+<br/>
+
+```mermaid
+flowchart LR
+  A[(MySQL<br/>320+ tables)] -->|binlog| B[Maxwell CDC]
+  B --> C[[Kafka<br/>change events]]
+  C --> D[(OpenSearch<br/>400K+ docs)]
+  D --> E[REST API + Redis]
+```
+
+Every row change is indexed in near real time — reads never touch the bucketed tables.
+
+</details>
+
+---
+
+## 💼 Experience
+
+**Software Engineer — People Interactive (Shaadi.com)** · *Jul 2026 – Present* · Mumbai
+- 💰 Migrated production workloads from Intel EC2 to **AWS Graviton (ARM)** — **~20% infra cost savings**
+- ⚡ Tuned queries and backend workflows — **35% faster APIs, 25% fewer errors**
+- 🛠️ Built **Golang microservices** and the Contact View CDC pipeline; maintain **15+ REST APIs** across Node.js and Go
+- 🔐 Moved service credentials into **AWS Secrets Manager** for safer rotation
+
+**Software Engineer Intern — Ssquad Ventures** · *May 2025 – Jul 2025* · Mumbai
+- Wrote **30+ REST APIs** for the Bidsyy app serving **1,000+ requests/day at ~200 ms** with 95%+ reliability
+- Added JWT auth, OTP verification and location-based matching
+
+---
+
+## 📈 Engineering Impact
+
+<div align="center">
+
+| ⚡ 35% | 📉 25% | 💰 ~20% | 🔄 400K+ | 🤖 97.9% |
+|:--:|:--:|:--:|:--:|:--:|
+| faster API responses | fewer backend errors | infra cost saved (Graviton) | records indexed via Kafka CDC | AI field retention |
 
 </div>
 
 ---
 
-## Featured Projects
+## 🛠️ Tech Stack
 
-### 🔄 Contact View Microservice
-- Designed a scalable reverse contact-view lookup service.
-- Built a real-time CDC pipeline using Maxwell, Kafka and OpenSearch.
-- Indexed 400K+ records without scanning 320+ bucket-wise MySQL tables.
-- Integrated Redis and REST APIs for efficient retrieval and profile enrichment.
+<div align="center">
 
-### 🤖 BioBytes | AI Biodata Extraction
-- Built an AI-powered document intelligence pipeline using Vision LLMs.
-- Extracts and normalizes structured information from handwritten and multilingual documents.
-- Achieved 97.9% field retention across evaluated biodatas.
+<img src="https://skillicons.dev/icons?i=go,python,ts,js,cpp,nodejs,express,react,kafka&theme=dark" />
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,elasticsearch,aws,docker,githubactions,gitlab,linux&theme=dark" />
 
-### 🎨 Real-Time Collaborative Whiteboard
-- Built a real-time collaborative platform using React, Node.js, Socket.IO and MongoDB.
-- Enabled concurrent collaboration with sub-second latency.
-- Implemented authentication, REST APIs and optimized database queries.
+<br/>
+
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
+![ScyllaDB](https://img.shields.io/badge/ScyllaDB-6CD5E7?style=flat-square&logo=scylladb&logoColor=black)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![AWS Graviton](https://img.shields.io/badge/AWS_Graviton-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![CDC](https://img.shields.io/badge/Change_Data_Capture-0e7490?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-2563eb?style=flat-square)
+
+</div>
 
 ---
 
-## Competitive Programming
+## 🏆 Competitive Programming
 
 <div align="center">
 
@@ -108,12 +173,11 @@ I enjoy engineering scalable backend systems, designing distributed architecture
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=rajit-2003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajit-2003&layout=compact&theme=tokyonight&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=rajit-2003&theme=tokyonight&hide_border=true" />
@@ -122,19 +186,17 @@ I enjoy engineering scalable backend systems, designing distributed architecture
 
 ---
 
-## Let's Connect
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajit-singh-purviya/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajit-2003)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajitpurviya9@gmail.com)
+### 🤝 Let's build something
 
-</div>
+Hiring for backend, distributed systems or AI infrastructure — or want to talk shop about **Kafka, search or LLM pipelines**? My inbox is open.
 
-<div align="center">
+[![Portfolio](https://img.shields.io/badge/Visit_my_portfolio-0e7490?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rajit-2003.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajit-singh-purviya/)
 
 *"Building systems that scale, solving problems that matter."*
 
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:0e7490,100:0f172a&height=110&section=footer" width="100%" />
 
+</div>
